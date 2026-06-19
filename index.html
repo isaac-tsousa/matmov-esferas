@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATMOV — Esfera</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b192c;
+            color: #e2e8f0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        header .logo {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: #00ff88;
+            text-shadow: 0 0 24px rgba(0, 255, 136, 0.5);
+        }
+
+        header .subtitle {
+            font-size: 1rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #64748b;
+            margin-top: 8px;
+        }
+
+        header .divider {
+            width: 120px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #00ff88, transparent);
+            margin: 20px auto 0;
+        }
+
+        .section-title {
+            font-size: 0.8rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #00bfff;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(0, 255, 136, 0.2);
+            border-radius: 14px;
+            padding: 28px 28px 24px;
+            text-decoration: none;
+            color: inherit;
+            transition: border-color 0.2s, background 0.2s, transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .card:hover {
+            border-color: #00ff88;
+            background: rgba(0, 255, 136, 0.06);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(0, 255, 136, 0.15);
+        }
+
+        .card-number {
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            color: #00ff88;
+            text-transform: uppercase;
+        }
+
+        .card-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #f1f5f9;
+            line-height: 1.4;
+        }
+
+        .card-desc {
+            font-size: 0.88rem;
+            color: #64748b;
+        }
+
+        .card-arrow {
+            margin-top: auto;
+            padding-top: 14px;
+            font-size: 1.1rem;
+            color: #00ff88;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .card:hover .card-arrow {
+            opacity: 1;
+        }
+
+        footer {
+            margin-top: 80px;
+            font-size: 0.78rem;
+            letter-spacing: 2px;
+            color: #334155;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">MATMOV</div>
+        <div class="subtitle">Laboratórios Interativos de Matemática</div>
+        <div class="divider"></div>
+    </header>
+
+    <p class="section-title">Módulo — Esfera</p>
+
+    <div class="grid">
+
+        <a class="card" href="esfera/001_esfera.html">
+            <div class="card-number">Lab 01</div>
+            <div class="card-title">A Formação da Esfera</div>
+            <div class="card-desc">Explore como a esfera é gerada pela revolução de um semicírculo ao redor de um eixo.</div>
+            <div class="card-arrow">→</div>
+        </a>
+
+        <a class="card" href="esfera/002_area_volume.html">
+            <div class="card-number">Lab 02</div>
+            <div class="card-title">Área e Volume da Esfera</div>
+            <div class="card-desc">Visualize e calcule a área da superfície e o volume de uma esfera de forma interativa.</div>
+            <div class="card-arrow">→</div>
+        </a>
+
+        <a class="card" href="esfera/003_elementos_esfera_seccao.html">
+            <div class="card-number">Lab 03</div>
+            <div class="card-title">Elementos da Esfera</div>
+            <div class="card-desc">Identifique os elementos da esfera: centro, raio, diâmetro, cordas e secoes planas.</div>
+            <div class="card-arrow">→</div>
+        </a>
+
+        <a class="card" href="esfera/004_fuso_cunha.html">
+            <div class="card-number">Lab 04</div>
+            <div class="card-title">Cunha e Fuso Esférico</div>
+            <div class="card-desc">Compreenda o fuso e a cunha esférica, suas definições e fórmulas de área.</div>
+            <div class="card-arrow">→</div>
+        </a>
+
+        <a class="card" href="esfera/005_inscricao.html">
+            <div class="card-number">Lab 05</div>
+            <div class="card-title">Inscrição e Circunscrição</div>
+            <div class="card-desc">Explore as relações entre a esfera e os sólidos inscritos e circunscritos a ela.</div>
+            <div class="card-arrow">→</div>
+        </a>
+
+        <a class="card" href="esfera/006_planeta_esfera.html">
+            <div class="card-number">Lab 06</div>
+            <div class="card-title">A Terra e os Fusos</div>
+            <div class="card-desc">Aplique os conceitos da esfera ao globo terrestre: paralelos, meridianos e fusos horários.</div>
+            <div class="card-arrow">→</div>
+        </a>
+
+        <a class="card" href="esfera/007_projecao_planeta.html">
+            <div class="card-number">Lab 07</div>
+            <div class="card-title">Projeção Cilíndrica de Mercator</div>
+            <div class="card-desc">Entenda como a superfície esférica da Terra é mapeada em um plano bidimensional.</div>
+            <div class="card-arrow">→</div>
+        </a>
+
+    </div>
+
+    <footer>matmov &copy; 2026</footer>
+
+</body>
+</html>
